@@ -1,0 +1,54 @@
+.product-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  text-align: center;
+  padding: 16px;
+  transition: transform 0.2s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+.product-image {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.product-title {
+  font-size: 1.1rem;
+  color: #333;
+  margin: 0;
+}
+
+.catalog-container {
+  padding: 20px;
+  background: #f8f8f8;
+  min-height: 100vh;
+}
+
+.catalog-title {
+  text-align: center;
+  font-size: 2rem;
+  color: #444;
+  margin-bottom: 30px;
+}
+
+.catalog-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.app {
+  font-family: "Segoe UI", sans-serif;
+}
+
+.store-header {
+  background: #4cafef;
+  padding: 20px;
+  text-align: center;
+  color: white;
+}
